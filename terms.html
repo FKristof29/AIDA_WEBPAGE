@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AIDA – Terms of service</title>
+<meta name="description" content="Terms for using the AIDA desktop assistant.">
+<style>
+:root{--bg:#f7f7f4;--ink:#1b2128;--mute:#5d6670;--line:#dcdfe3;--accent:#1f5fbf;--card:#fff}
+@media (prefers-color-scheme:dark){:root{--bg:#12161b;--ink:#e7ebef;--mute:#98a2ac;--line:#2a333d;--accent:#7aaaff;--card:#1a2027}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 system-ui,-apple-system,"Segoe UI",sans-serif}
+header,main,footer{max-width:700px;margin:0 auto;padding:0 18px}
+header{padding-top:48px}
+h1{font-size:2rem;line-height:1.2;margin:0 0 8px}
+.lead{font-size:1.1rem;color:var(--mute);margin:0 0 20px}
+h2{font-size:1.25rem;margin:40px 0 8px}
+h3{font-size:1rem;margin:20px 0 4px}
+a{color:var(--accent)}
+a:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+nav{margin:16px 0 0;display:flex;gap:16px;flex-wrap:wrap;font-size:.95rem}
+pre{background:var(--card);border:1px solid var(--line);border-radius:8px;padding:12px;overflow-x:auto;font-size:.85rem;line-height:1.5}
+table{width:100%;border-collapse:collapse;font-size:.95rem;display:block;overflow-x:auto}
+th,td{text-align:left;padding:8px 10px;border-bottom:1px solid var(--line);vertical-align:top}
+li{margin:4px 0}
+footer{padding:40px 18px 48px;color:var(--mute);font-size:.9rem}
+</style>
+</head>
+<body>
+<header>
+  <h1>Terms of service</h1>
+  <p class="lead">AIDA – Artificial Intelligence Desktop Assistant</p>
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="privacy.html">Privacy policy</a>
+    <a href="terms.html">Terms of service</a>
+    <a href="https://github.com/FKristof29/AIDA">Source code</a>
+  </nav>
+</header>
+<main>
+<p><em>Last updated: <span id="d"></span></em></p>
+
+<h3>1. Acceptance</h3>
+<p>By installing or using AIDA you agree to these terms. If you do not agree, do not use the software.</p>
+
+<h3>2. The software</h3>
+<p>AIDA is an open-source desktop assistant developed as a thesis project. It runs on your computer and uses AI models to plan and review tasks. It is provided for personal and educational use.</p>
+
+<h3>3. Your responsibilities</h3>
+<ul>
+  <li>You review and approve each action AIDA proposes. Approved actions are carried out on your behalf.</li>
+  <li>You keep your PIN, API keys and Google credentials private and do not commit them to a public repository.</li>
+  <li>You use AIDA lawfully and in line with the terms of Google and any AI model provider you connect.</li>
+</ul>
+
+<h3>4. Google services</h3>
+<p>If you connect a Google account, AIDA acts only within the permissions you grant and only after your approval. It creates unsent Gmail drafts and cannot send email. You can revoke access at any time at <a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a>. See the <a href="privacy.html">privacy policy</a> for how data is handled.</p>
+
+<h3>5. AI limitations</h3>
+<p>AI output can be wrong. AIDA includes a guardian review, rule checks and undo for file actions, but these do not guarantee that every mistake is caught. Keep backups of important files.</p>
+
+<h3>6. No warranty</h3>
+<p>The software is provided "as is", without warranty of any kind, express or implied, including fitness for a particular purpose.</p>
+
+<h3>7. Limitation of liability</h3>
+<p>To the extent permitted by law, the developer is not liable for any loss of data or other damages arising from the use of the software.</p>
+
+<h3>8. Changes and termination</h3>
+<p>These terms may be updated; the current version is always on this page. You may stop using AIDA at any time by uninstalling it and deleting its local data.</p>
+
+<h3>9. Contact</h3>
+<p><a href="mailto:YOUR_EMAIL@example.com">YOUR_EMAIL@example.com</a></p>
+</main>
+<footer>© <span id="y"></span> AIDA. Open-source thesis project.</footer>
+<script>document.getElementById("y").textContent=new Date().getFullYear();document.getElementById("d").textContent=new Date().toLocaleDateString("en-GB",{year:"numeric",month:"long",day:"numeric"});</script>
+</body>
+</html>
